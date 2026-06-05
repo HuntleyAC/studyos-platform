@@ -1,0 +1,28 @@
+# Секреты (Самое важное!)
+.env
+.env.local
+*.env
+
+# Бэкенд (Python / FastAPI)
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Фронтенд (На всякий случай дублируем для корня)
+node_modules/
+.next/
+out/
+dist/
+npm-debug.log*
+
+# Системные файлы (Windows / Mac)
+.DS_Store
+Thumbs.db
+NUL
+CON
+PRN
+AUX
+LPT*
+COM*
